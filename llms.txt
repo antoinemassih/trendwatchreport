@@ -1,0 +1,37 @@
+# Patient Comet
+
+> Weekly articles on AI, technology, and creative work. One argument a week. Researched to the root. Openly opinionated.
+
+**Author:** Nadim A. Massih — Lead AI Strategist
+**Site:** https://patientcomet.ai/
+**Publication cadence:** Weekly
+
+Patient Comet publishes original analysis on the structural shifts in AI, software, creative work, and strategy. Each article takes one argument, researches it to the source, and says plainly what it means. No summaries of other people's takes. No hedged conclusions.
+
+---
+
+## Articles
+
+- [The Vibe Coder Fallacy](https://patientcomet.ai/essay-01.html) — Three AI-built apps breached in their first 90 days. The gap between a working demo and production-safe software is not closing — it is being hidden by tools that make broken things look finished. Published: 3 April 2026.
+
+- [LLMflation: The Price of the Wrong Hands](https://patientcomet.ai/essay-02.html) — Microsoft cancelled its Claude Code licences after engineers burned through the company's entire annual AI budget in weeks. LLMflation is what happens when AI access outpaces AI governance. Published: June 2026.
+
+- [Own Your AI](https://patientcomet.ai/essay-03.html) — DeepSeek trained a world-class model for $294,000 and released it free. AI is shifting from a service you subscribe to, to a feature you ship. The companies that own their models will compound. Published: 30 April 2026.
+
+- [The Last Human Reader](https://patientcomet.ai/essay-04.html) — Condé Nast's CEO confirmed AI-driven traffic referrals to Vogue dropped more than 50% in 2025. The primary reader of most published content is no longer human. Published: 3 June 2026.
+
+- [Anyone Can Make It Now](https://patientcomet.ai/essay-05.html) — Google made its film studio free. WPP cut a third of its creative headcount. AI handed every team a film studio and recording booth. What separates the winners is not access to the tools. Published: 3 June 2026.
+
+- [The Second Customer](https://patientcomet.ai/essay-06.html) — AI-sourced traffic to US retail grew 393% in Q1 2026 and now converts 42% better than human traffic. Your product already serves a second user — the AI agent acting on a buyer's behalf. Most interfaces were not built for it. Published: 4 June 2026.
+
+- [When Code Is Cheap, What Do You Ship?](https://patientcomet.ai/essay-07.html) — Snap fired a thousand people because AI writes 65% of its code. The hardest problems in software — requirements, production debugging, good decisions, communication, reliability — have not changed. Technology changed. Engineering did not. Published: 28 May 2026.
+
+- [The Taste Problem](https://patientcomet.ai/essay-08.html) — Instagram head Adam Mosseri declared in January 2026 that authenticity is becoming infinitely reproducible. When AI can fake polish and effort, the new proof of human presence is specificity, voice, and the visible mark of a real person's perspective. Published: 4 June 2026.
+
+---
+
+## About
+
+Patient Comet is written by Nadim A. Massih, an AI and Tech Strategist. The publication exists because most AI coverage is either breathless or dismissive. Patient Comet tries to be neither: to take the shifts seriously, research them properly, and say plainly what they mean for the people doing real work.
+
+Contact: patientcomet.ai
